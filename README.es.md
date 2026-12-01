@@ -32,6 +32,7 @@ producto → proyectos propios, UX y coordinación de equipos artísticos y téc
 
 - **Lenguajes:** C++ · Java · C# · JavaScript · TypeScript · PHP · SQL
 - **Audio y aplicaciones nativas:** DSP · JUCE · .NET · VST3 / CLAP / Audio Unit · MIDI · OSC/UDP
+- **Frontend web:** Angular · Ionic · Tailwind CSS · Bootstrap
 - **Backend y APIs:** Node.js · Express · Symfony · REST · Webhooks
 - **Bases de datos:** PostgreSQL · MySQL · Oracle · SQLite · MongoDB
 - **Sistemas y herramientas:** Linux · Docker · Nginx · Bash · Git · GitHub Actions · CMake
